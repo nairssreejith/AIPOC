@@ -1,0 +1,12 @@
+bin/
+obj/
+.git/
+.gitignore
+node_modules/
+**/*.user
+**/*.swp
+.env*
+appsettings.Development.json
+appsettings.Local.json
+frontend/
+Dockerfile.*
