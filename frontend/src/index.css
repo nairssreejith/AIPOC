@@ -1,0 +1,230 @@
+:root {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400;
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  color-scheme: light;
+  --background: #f4f6fb;
+  --surface: #ffffff;
+  --surface-muted: #f8fafc;
+  --foreground: #0f172a;
+  --foreground-muted: #475467;
+  --outline: rgba(15, 23, 42, 0.12);
+  --outline-strong: rgba(15, 23, 42, 0.25);
+  --primary: #2563eb;
+  --primary-muted: #1d4ed8;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --warning: #ca8a04;
+  --card-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #0b1120;
+  --surface: #0f172a;
+  --surface-muted: #111b33;
+  --foreground: #f8fafc;
+  --foreground-muted: rgba(248, 250, 252, 0.7);
+  --outline: rgba(148, 163, 184, 0.2);
+  --outline-strong: rgba(148, 163, 184, 0.35);
+  --primary: #60a5fa;
+  --primary-muted: #3b82f6;
+  --card-shadow: 0 25px 50px rgba(2, 6, 23, 0.7);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.text-muted {
+  color: var(--foreground-muted);
+}
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--outline);
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  box-shadow: var(--card-shadow);
+}
+
+.card-muted {
+  background-color: var(--surface-muted);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  border: 1px solid var(--outline);
+}
+
+.input {
+  width: 100%;
+  border-radius: 0.9rem;
+  border: 1px solid var(--outline);
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  color: var(--foreground);
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+:root[data-theme="dark"] .input {
+  background-color: rgba(15, 23, 42, 0.8);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.btn {
+  border: none;
+  border-radius: 0.85rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-muted);
+}
+
+.btn-success {
+  background-color: var(--success);
+  color: #fff;
+}
+
+.btn-danger {
+  background-color: var(--danger);
+  color: #fff;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(16px);
+  background-color: rgba(244, 246, 251, 0.95);
+  border-bottom: 1px solid var(--outline);
+}
+
+:root[data-theme="dark"] .navbar {
+  background-color: rgba(11, 17, 32, 0.85);
+}
+
+.nav-inner {
+  margin: 0 auto;
+  max-width: 1100px;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-link {
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--foreground-muted);
+}
+
+.nav-link.active,
+.nav-link:hover {
+  background-color: var(--surface-muted);
+  color: var(--primary);
+}
+
+.theme-toggle {
+  border-radius: 50%;
+  border: 1px solid var(--outline);
+  background-color: var(--surface);
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  font-size: 1.1rem;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.35rem 0.95rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.status-pending {
+  background-color: rgba(250, 204, 21, 0.2);
+  color: var(--warning);
+  border-color: rgba(250, 204, 21, 0.4);
+}
+
+.status-approved {
+  background-color: rgba(34, 197, 94, 0.2);
+  color: var(--success);
+  border-color: rgba(34, 197, 94, 0.4);
+}
+
+.status-rejected {
+  background-color: rgba(239, 68, 68, 0.2);
+  color: var(--danger);
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+.pending-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  border-top: 1px solid var(--outline);
+}
+
+.pending-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--outline);
+}
+
+@media (min-width: 768px) {
+  .pending-item {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

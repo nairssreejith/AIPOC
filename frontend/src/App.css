@@ -1,0 +1,96 @@
+#root {
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+.main-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.grid-two-column {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.section-heading {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.muted-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--foreground-muted);
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.loading-state {
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.form-stack {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+.field-error {
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  color: var(--danger);
+}
+
+.alert-error {
+  color: var(--danger);
+  font-size: 0.9rem;
+}
+
+.alert-success {
+  color: var(--success);
+  font-size: 0.9rem;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.section-subtitle {
+  margin-top: 0.35rem;
+  color: var(--foreground-muted);
+  font-size: 0.95rem;
+}
+
+.actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}

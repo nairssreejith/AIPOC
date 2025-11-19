@@ -1,0 +1,25 @@
+@backend_HostAddress = http://localhost:5008
+
+### Register a new user
+POST {{backend_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+	"name": "Ada Lovelace",
+	"email": "ada@example.com",
+	"password": "Sup3rSecure!"
+}
+
+### Login as approved user (token required for admin calls)
+POST {{backend_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+	"email": "admin@example.com",
+	"password": "ChangeMe123!"
+}
+
+### List pending users (replace token)
+GET {{backend_HostAddress}}/api/admin/pending
+Authorization: Bearer {{jwtToken}}
+
