@@ -12,7 +12,7 @@ COPY . .
 RUN dotnet build "backend.csproj" -c ${BUILD_CONFIGURATION} --no-restore
 
 FROM build AS publish
-RUN dotnet publish "backend.csproj" -c ${BUILD_CONFIGURATION} -o /app/publish /p:UseAppHost=false --no-restore
+RUN dotnet publish "backend.csproj" -c ${BUILD_CONFIGURATION} --no-restore -o /app/publish /p:UseAppHost=false
 
 FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
 ARG APP_UID=64123

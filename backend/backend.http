@@ -7,7 +7,7 @@ Content-Type: application/json
 {
 	"name": "Ada Lovelace",
 	"email": "ada@example.com",
-	"password": "Sup3rSecure!"
+	"password": "<set-password>"
 }
 
 ### Login as approved user (token required for admin calls)
@@ -16,7 +16,7 @@ Content-Type: application/json
 
 {
 	"email": "admin@example.com",
-	"password": "ChangeMe123!"
+	"password": "<set-password>"
 }
 
 ### List pending users (replace token)

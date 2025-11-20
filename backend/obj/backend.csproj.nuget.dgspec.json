@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\AdaniPoc\\backend\\backend.csproj": {}
+    "D:\\AdaniPoc\\backend\\backend.csproj": {}
   },
   "projects": {
-    "d:\\AdaniPoc\\backend\\backend.csproj": {
+    "D:\\AdaniPoc\\backend\\backend.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\AdaniPoc\\backend\\backend.csproj",
+        "projectUniqueName": "D:\\AdaniPoc\\backend\\backend.csproj",
         "projectName": "backend",
-        "projectPath": "d:\\AdaniPoc\\backend\\backend.csproj",
+        "projectPath": "D:\\AdaniPoc\\backend\\backend.csproj",
         "packagesPath": "C:\\Users\\sreej\\.nuget\\packages\\",
-        "outputPath": "d:\\AdaniPoc\\backend\\obj\\",
+        "outputPath": "D:\\AdaniPoc\\backend\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\sreej\\AppData\\Roaming\\NuGet\\NuGet.Config"
